@@ -1,0 +1,10 @@
+body { font-family: Arial; background:#f4f6f8; }
+.container {
+  max-width:400px;
+  margin:30px auto;
+  background:#fff;
+  padding:20px;
+  border-radius:8px;
+}
+input, button { width:100%; padding:8px; margin:5px 0; }
+li { display:flex; justify-content:space-between; margin:5px 0; }

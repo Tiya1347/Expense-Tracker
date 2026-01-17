@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Expense Tracker</h2>
+
+  <input id="text" placeholder="Description">
+  <input id="amount" type="number" placeholder="Amount (+ income / - expense)">
+  <button onclick="addTransaction()">Add</button>
+
+  <h3>Balance: ₹<span id="balance">0</span></h3>
+
+  <ul id="list"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
